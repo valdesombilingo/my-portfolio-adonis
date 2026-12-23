@@ -1,3 +1,5 @@
+import { errors as limiterErrors } from '@adonisjs/limiter'
+import env from '#start/env'
 import app from '@adonisjs/core/services/app'
 import { type HttpContext, ExceptionHandler } from '@adonisjs/core/http'
 import type { StatusPageRange, StatusPageRenderer } from '@adonisjs/core/types/http'
@@ -34,6 +36,26 @@ export default class HttpExceptionHandler extends ExceptionHandler {
    * response to the client
    */
   async handle(error: unknown, ctx: HttpContext) {
+    if (
+      error instanceof limiterErrors.E_TOO_MANY_REQUESTS &&
+      ctx.route?.name === 'contact.submit' &&
+      ctx.request.accepts(['html', 'application/vnd.api+json', 'json']) === 'html'
+    ) {
+      const minutes = Math.max(1, Math.ceil(error.response.availableIn / 60))
+      for (const [name, value] of Object.entries(error.getDefaultHeaders())) {
+        ctx.response.header(name, value)
+      }
+
+      // Unpoly replaces only the notice, preserving the visitor’s text.
+      ctx.response.header('X-Up-Target', '#contact-limit-status')
+      return ctx.response.status(429).send(
+        await ctx.view.render('pages/contact', {
+          turnstileSiteKey: env.get('TURNSTILE_SITE_KEY'),
+          contactLimitMessage: `Limite d’envoi atteinte. Réessayez dans ${minutes} minute${minutes > 1 ? 's' : ''}.`,
+        })
+      )
+    }
+
     return super.handle(error, ctx)
   }
 

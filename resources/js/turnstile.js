@@ -62,7 +62,9 @@ export function initTurnstile() {
           'sitekey': element.dataset.sitekey,
           'action': 'contact',
           'language': 'fr',
-          'size': 'flexible',
+          'size': element.clientWidth < 300 ? 'compact' : 'flexible',
+          'theme': 'light',
+          'appearance': 'interaction-only',
 
           'callback': () => update(''),
 

@@ -178,7 +178,7 @@
             'up-submit': true,
             'up-target': '#contact-form-card',
             'up-history': false,
-            'up-disable': 'button[type="submit"]',
+            'up-disable': 'button[type=submit]',
             class: 'mt-8 flex flex-col gap-6',
           })
             {{-- NOM --}}
@@ -264,13 +264,39 @@
               <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
             </div>
             {{-- CLOUDFLARE TURNSTILE --}}
-            <div data-contact-turnstile data-sitekey="{{ turnstileSiteKey }}"></div>
+            <div class="flex min-w-0 flex-col gap-2">
+              <div
+                data-contact-turnstile
+                data-sitekey="{{ turnstileSiteKey }}"
+                class="w-full"
+              ></div>
 
-            <p role="status" data-contact-status>Vérification en cours…</p>
+              <p
+                role="status"
+                data-contact-status
+                class="font-body text-sm leading-5 text-dark-gray"
+              >
+                Vérification en cours…
+              </p>
 
-            <noscript>
-              Activez JavaScript pour envoyer un message ou contactez-moi sur LinkedIn.
-            </noscript>
+              <noscript>
+                <p class="font-body text-sm leading-5 text-dark-gray">
+                  Activez JavaScript pour envoyer un message ou contactez-moi sur LinkedIn.
+                </p>
+              </noscript>
+            </div>
+            {{-- MESSAGE DE LIMITATION --}}
+            <div id="contact-limit-status" role="alert">
+              @if(contactLimitMessage)
+                <div class="rounded-2xl border border-red-200 bg-red-50 px-4 py-4">
+                  <p class="font-body text-base font-semibold text-dark">Limite d’envoi atteinte</p>
+
+                  <p class="mt-1 font-body text-sm leading-6 text-dark-gray">
+                    {{ contactLimitMessage }}
+                  </p>
+                </div>
+              @end
+            </div>
             {{-- BOUTON D’ENVOI --}}
             <button
               type="submit"
@@ -281,7 +307,7 @@
             </button>
             {{-- POLITIQUE DE CONFIDENTIALITÉ --}}
             <p class="font-body text-xs leading-5 text-dark-gray">
-              Les informations transmises via ce formulaire sont utilisées uniquement pour répondre à votre demande.
+              Vos données servent à traiter votre demande et à prévenir les abus. Ce formulaire est protégé par Cloudflare Turnstile.
               <a
                 href="{{ route('privacy') }}"
                 up-follow
