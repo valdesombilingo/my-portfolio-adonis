@@ -1,6 +1,8 @@
 import type { HttpContext } from '@adonisjs/core/http'
 import mail from '@adonisjs/mail/services/main'
 import { contactValidator } from '#validators/contact'
+import env from '#start/env'
+import { verifyContact } from '#services/turnstile_service'
 
 export default class ContactController {
   async submit({ request, response, session }: HttpContext) {
@@ -11,6 +13,20 @@ export default class ContactController {
     }
 
     const payload = await request.validateUsing(contactValidator)
+
+    // Cloudflare Turnstile verification
+    const verified = await verifyContact(
+      request.input('cf-turnstile-response'),
+      env.get('TURNSTILE_SECRET'),
+      env.get('TURNSTILE_HOSTNAMES'),
+      env.get('NODE_ENV')
+    )
+
+    if (!verified) {
+      session.flash('error', 'Vérification impossible. Veuillez réessayer.')
+
+      return response.redirect().back()
+    }
 
     try {
       await mail.send((message) => {

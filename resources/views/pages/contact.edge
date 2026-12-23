@@ -263,9 +263,18 @@
               <label for="website">Site web</label>
               <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
             </div>
+            {{-- CLOUDFLARE TURNSTILE --}}
+            <div data-contact-turnstile data-sitekey="{{ turnstileSiteKey }}"></div>
+
+            <p role="status" data-contact-status>Vérification en cours…</p>
+
+            <noscript>
+              Activez JavaScript pour envoyer un message ou contactez-moi sur LinkedIn.
+            </noscript>
             {{-- BOUTON D’ENVOI --}}
             <button
               type="submit"
+              disabled
               class="btn btn-responsive btn-primary mt-2 w-full cursor-pointer disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto sm:self-start"
             >
               Envoyer le message
