@@ -1,4 +1,4 @@
-# Valdes Ombilingo — Portfolio
+# Valdes Ombilingo - Portfolio
 
 [English](./README.md) | **Français**
 
@@ -57,8 +57,13 @@ Configurer l'environnement comme indiqué ci-dessous, puis initialiser l'applica
 ```bash
 node ace generate:key
 node ace migration:run
+```
+
+```bash
 npm run dev
 ```
+
+Ou : `node ace serve --watch`
 
 Ouvrir [http://localhost:3333](http://localhost:3333).
 
@@ -88,6 +93,7 @@ Par défaut, la base SQLite est créée dans `tmp/db.sqlite3`. Les migrations in
 | Commande | Description |
 | --- | --- |
 | `npm run dev` | Démarrer le serveur de développement avec HMR |
+| `node ace serve --watch` | Démarrer le serveur avec redémarrage automatique |
 | `npm run build` | Générer la version de production |
 | `npm start` | Démarrer l'application depuis son dossier de production |
 | `npm run test` | Lancer le gestionnaire de tests Japa |
@@ -144,8 +150,9 @@ Aucune licence open source n'a été accordée. Le projet est déclaré `UNLICEN
 
 ## Auteur
 
-**Valdes Ombilingo** — Développeur web et marketeur digital.
+**Valdes Ombilingo** - Développeur web et marketeur digital.
 
 - [Portfolio](https://valdesombilingo.com)
 - [GitHub](https://github.com/valdesombilingo)
 - [LinkedIn](https://www.linkedin.com/in/valdes-ombilingo-b94a72359)
+- [Instagram](https://www.instagram.com/valdes__val)
