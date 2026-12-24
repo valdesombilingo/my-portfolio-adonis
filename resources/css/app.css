@@ -21,7 +21,7 @@
 }
 
 /* =========================================================
-   THÈME
+   THÈME audio-player
    ========================================================= */
 
 @theme {
@@ -41,10 +41,10 @@
   --color-light-gray: #d7cfc4;
   --color-gray-custom: #76726c;
   --color-dark-gray: #5a5753;
-  --color-dark: #2c2b29;
+  --color-dark: #3d3a36;
 
   /* Couleurs de marque */
-  --color-brown: #bb9d72; /* #c3a882 */
+  --color-brown: #b58e68; /* #c3a882 / #bb9d72 #309A6A */
   --color-green-custom: #33a370;
   --color-dark-green: #309a6a;
   --color-blue-custom: #4d8ca0;
@@ -54,7 +54,7 @@
 }
 
 /* =========================================================
-   UNPOLY
+   UNPOLY 
    ========================================================= */
 
 up-progress-bar {
@@ -164,7 +164,7 @@ up-progress-bar {
 }
 
 .card-highlight {
-  @apply font-heading text-3xl font-bold text-brown;
+  @apply font-heading text-3xl font-bold text-brown/70;
 }
 
 .card-description {
@@ -333,7 +333,7 @@ up-progress-bar {
 }
 
 .learning-card {
-  @apply w-full rounded-4xl bg-brown px-6 py-5 sm:max-w-2xl sm:rounded-full sm:px-8;
+  @apply w-full rounded-4xl bg-brown/95 px-6 py-5 sm:max-w-2xl sm:rounded-full sm:px-8;
 }
 
 .learning-title {
@@ -345,7 +345,7 @@ up-progress-bar {
 }
 
 /* =========================================================
-   LECTEUR AUDIO
+   LECTEUR AUDIO project-kpi-card
    ========================================================= */
 
 .audio-player {
@@ -353,7 +353,7 @@ up-progress-bar {
 }
 
 .audio-capsule {
-  @apply flex max-w-full items-center rounded-full bg-brown p-1 font-body text-dark;
+  @apply flex max-w-full items-center rounded-full bg-brown/95 p-1 font-body text-dark;
 
   width: 10.5rem;
   min-height: 2.75rem;
@@ -515,7 +515,7 @@ up-progress-bar {
 }
 
 .project-kpi-card {
-  @apply rounded-3xl bg-brown px-6 py-8 text-white-custom;
+  @apply rounded-3xl bg-brown/95 px-6 py-8 text-white-custom;
 }
 
 .project-kpi-value {

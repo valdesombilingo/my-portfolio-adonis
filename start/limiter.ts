@@ -22,5 +22,5 @@ export const throttle = limiter.define('global', () => {
  * Contact form rate limiter
  */
 export const contactThrottle = limiter.define('contact', () => {
-  return limiter.allowRequests(3).every('15 minutes')
+  return limiter.allowRequests(5).every('15 minutes')
 })

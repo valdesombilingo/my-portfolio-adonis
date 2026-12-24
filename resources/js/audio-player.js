@@ -83,7 +83,7 @@ export function initAudioPlayer() {
       wavesurfer = WaveSurfer.create({
         container: wave,
         height: 40,
-        waveColor: '#968367',
+        waveColor: '#8A785E',
         progressColor: '#463D30',
         cursorWidth: 0,
         normalize: true,
