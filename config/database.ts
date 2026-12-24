@@ -1,5 +1,16 @@
+import { mkdirSync } from 'node:fs'
+import { dirname, isAbsolute } from 'node:path'
 import app from '@adonisjs/core/services/app'
 import { defineConfig } from '@adonisjs/lucid'
+import env from '#start/env'
+
+const configuredPath = env.get('SQLITE_DB_PATH')
+if (configuredPath && !isAbsolute(configuredPath)) {
+  throw new Error('SQLITE_DB_PATH must be an absolute path')
+}
+
+const databasePath = configuredPath || app.tmpPath('db.sqlite3')
+mkdirSync(dirname(databasePath), { recursive: true, mode: 0o700 })
 
 const dbConfig = defineConfig({
   /**
@@ -19,7 +30,7 @@ const dbConfig = defineConfig({
     sqlite: {
       client: 'better-sqlite3',
       connection: {
-        filename: app.tmpPath('db.sqlite3'),
+        filename: databasePath,
       },
       useNullAsDefault: true,
       migrations: {
