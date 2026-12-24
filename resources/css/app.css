@@ -140,7 +140,15 @@ up-progress-bar {
    ========================================================= */
 
 .btn {
-  @apply inline-flex items-center justify-center rounded-full border px-6 py-3 font-body font-semibold transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 active:scale-[0.98] md:active:scale-100 lg:hover:-translate-y-0.5;
+  @apply inline-flex items-center justify-center rounded-full border px-6 py-3 font-body font-semibold;
+  @apply transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-2;
+  @apply not-disabled:active:scale-[0.98] md:not-disabled:active:scale-100;
+  @apply lg:not-disabled:hover:-translate-y-0.5;
+  @apply motion-reduce:transition-none;
+}
+
+.btn:disabled {
+  -webkit-tap-highlight-color: transparent;
 }
 
 .btn-responsive {
@@ -148,11 +156,13 @@ up-progress-bar {
 }
 
 .btn-primary {
-  @apply border-green-custom bg-green-custom text-white focus-visible:outline-green-custom lg:hover:shadow-md;
+  @apply border-green-custom bg-green-custom text-white focus-visible:outline-green-custom;
+  @apply lg:not-disabled:hover:shadow-md;
 }
 
 .btn-secondary {
-  @apply border-light-gray bg-white/80 font-medium text-dark backdrop-blur-sm focus-visible:outline-light-gray lg:hover:bg-white;
+  @apply border-light-gray bg-white/80 font-medium text-dark backdrop-blur-sm focus-visible:outline-light-gray;
+  @apply lg:not-disabled:hover:bg-white;
 }
 
 /* =========================================================
