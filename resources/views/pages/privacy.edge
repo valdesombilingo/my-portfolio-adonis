@@ -10,11 +10,7 @@
   @!backNav({
     href: route('home'),
   })
-  {{--
-    =========================================================
-    HERO
-    =========================================================
-  --}}
+  {{-- HERO --}}
   <section id="privacy-hero" class="relative overflow-hidden px-4 text-dark sm:px-8 lg:px-10">
     <div
       class="mx-auto flex w-full max-w-4xl flex-col items-center gap-10 pb-10 pt-24 sm:gap-10 sm:pb-12 sm:pt-28 lg:gap-12 lg:pb-14 lg:pt-32"
@@ -27,49 +23,25 @@
       </h1>
     </div>
   </section>
-  {{--
-    =========================================================
-    CONTENU
-    =========================================================
-  --}}
+  {{-- CONTENU --}}
   <section
     id="privacy-content"
     class="relative overflow-hidden px-4 pb-16 pt-2 text-dark sm:px-8 sm:pb-20 sm:pt-10 lg:px-10 lg:pb-24"
   >
     <div class="content-column flex flex-col">
       <p class="font-body text-sm font-medium text-dark-gray">
-        Dernière mise à jour : 25 septembre 2026
+        Dernière mise à jour : 23 décembre 2026
       </p>
-      {{--
-        =====================================================
-        INTRODUCTION
-        =====================================================
-      --}}
+      {{-- INTRODUCTION ET RESPONSABLE --}}
       <div class="mt-10">
         <h2 class="h2-brown">À propos de cette politique</h2>
 
         <p class="top-paragraph">
-          Cette politique explique quelles données personnelles sont traitées lors de votre navigation sur valdesombilingo.com ou de vos échanges via le formulaire de contact, pourquoi elles sont utilisées et comment exercer vos droits.
+          Cette politique explique quelles données personnelles sont traitées sur valdesombilingo.com, pourquoi elles le sont et comment exercer vos droits.
         </p>
 
         <p class="next-paragraph">
-          Ce portfolio personnel est édité par Valdes Ombilingo, basé à Kinshasa, en République démocratique du Congo.
-        </p>
-      </div>
-      {{--
-        =====================================================
-        RESPONSABLE DU TRAITEMENT
-        =====================================================
-      --}}
-      <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">1. Responsable du traitement</h2>
-
-        <p class="top-paragraph">
-          Le responsable du traitement des données collectées via ce site est Valdes Ombilingo.
-        </p>
-
-        <p class="next-paragraph">
-          Pour toute question concernant vos données personnelles ou pour exercer vos droits, vous pouvez écrire à
+          Ce portfolio est édité par Valdes Ombilingo, basé à Kinshasa, en République démocratique du Congo, responsable du traitement des données. Contact :
           <a
             href="mailto:contact@valdesombilingo.com"
             class="font-semibold text-brown underline-offset-2 lg:hover:underline"
@@ -78,171 +50,117 @@
           </a>.
         </p>
       </div>
-      {{--
-        =====================================================
-        DONNÉES COLLECTÉES
-        =====================================================
-      --}}
+      {{-- DONNÉES ET FINALITÉS --}}
       <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">2. Données collectées</h2>
+        <h2 class="project-subtitle">1. Données collectées et utilisation</h2>
+
+        <p class="top-paragraph">Le formulaire de contact comporte quatre champs obligatoires :</p>
+
+        <ul
+          class="mt-5 list-disc space-y-2 pl-6 font-body text-lg leading-7 text-dark-gray sm:text-base sm:leading-8"
+        >
+          <li>le prénom et le nom ;</li>
+          <li>l’adresse e-mail ;</li>
+          <li>le sujet de la demande ;</li>
+          <li>le message.</li>
+        </ul>
+
+        <p class="next-paragraph">
+          Ces informations servent uniquement à répondre à la demande et à assurer le suivi des échanges. Elles ne sont ni vendues, ni utilisées pour des newsletters ou de la publicité ciblée.
+        </p>
+
+        <p class="next-paragraph">
+          Aucune donnée sensible n’est demandée. Merci de ne transmettre ni mot de passe, ni donnée bancaire, ni document d’identité. Il est aussi possible d’écrire directement par e-mail, sans passer par le formulaire.
+        </p>
+
+        <p class="next-paragraph">
+          Pour bloquer les envois automatisés, Cloudflare Turnstile peut traiter des données techniques, comme l’adresse IP, les caractéristiques du navigateur et le domaine consulté, dès l’affichage du formulaire, même sans envoi de message. L’adresse IP sert aussi à limiter les tentatives répétées, et une empreinte numérique calculée à partir de l’adresse e-mail et du message permet de repérer les doublons.
+        </p>
+      </div>
+      {{-- DESTINATAIRES ET TRANSFERTS --}}
+      <div class="mt-12 sm:mt-16">
+        <h2 class="project-subtitle">2. Destinataires et transferts</h2>
 
         <p class="top-paragraph">
-          Lorsque vous utilisez le formulaire de contact, les informations suivantes peuvent être collectées :
+          Les messages sont reçus par Valdes Ombilingo. Les prestataires suivants interviennent dans le traitement :
         </p>
 
         <ul
           class="mt-5 list-disc space-y-2 pl-6 font-body text-lg leading-7 text-dark-gray sm:text-base sm:leading-8"
         >
-          <li>votre prénom et votre nom ;</li>
-          <li>votre adresse e-mail ;</li>
-          <li>le sujet de votre demande ;</li>
-          <li>le contenu du message que vous choisissez d’envoyer.</li>
+          <li>Hostinger : hébergement du site et messagerie professionnelle ;</li>
+          <li>
+            Cloudflare : vérification anti-spam. Pour la valider, le serveur lui envoie un jeton technique, sans le nom, l’adresse e-mail, le sujet ni le message. Plus de détails figurent dans la
+            <a
+              href="https://www.cloudflare.com/fr-fr/turnstile-privacy-policy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="font-semibold text-brown underline-offset-2 lg:hover:underline"
+            >
+              notice de confidentialité de Cloudflare Turnstile
+            </a>
+            ;
+          </li>
+          <li>Google : mesure d’audience après acceptation, ainsi que vidéos YouTube intégrées.</li>
         </ul>
 
         <p class="next-paragraph">
-          Aucune donnée sensible n’est volontairement demandée dans le formulaire. Il est recommandé de ne pas transmettre de mot de passe, de donnée bancaire, de document d’identité ou toute autre information sensible dans votre message.
+          Certaines données peuvent ainsi être traitées hors de la République démocratique du Congo. Hostinger indique encadrer ces transferts par des mesures contractuelles et de sécurité.
         </p>
       </div>
-      {{--
-        =====================================================
-        FINALITÉ
-        =====================================================
-      --}}
+      {{-- CONSERVATION --}}
       <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">3. Pourquoi ces données sont utilisées</h2>
+        <h2 class="project-subtitle">3. Durée de conservation</h2>
 
-        <p class="top-paragraph">
-          Les informations transmises via le formulaire sont utilisées uniquement pour recevoir votre demande, comprendre son contenu, vous répondre et poursuivre l’échange lorsque cela est nécessaire.
-        </p>
+        <ul
+          class="mt-5 list-disc space-y-2 pl-6 font-body text-lg leading-7 text-dark-gray sm:text-base sm:leading-8"
+        >
+          <li>
+            Messages : le temps nécessaire au suivi, et au plus douze mois après le dernier échange, sauf obligation légale ou nécessité particulière.
+          </li>
+          <li>Limitation des tentatives par adresse IP : période de 15 minutes.</li>
+          <li>Détection des doublons : empreinte comparée pendant 30 minutes.</li>
+          <li>Choix concernant les cookies : 180 jours dans le navigateur.</li>
+        </ul>
 
         <p class="next-paragraph">
-          Elles ne sont pas utilisées pour l’envoi de newsletters, la publicité ciblée ou la revente de données personnelles.
+          Les délais de 15 et 30 minutes correspondent à la durée des contrôles. Ils ne garantissent pas la suppression immédiate des enregistrements techniques.
         </p>
       </div>
-      {{--
-        =====================================================
-        CARACTÈRE VOLONTAIRE
-        =====================================================
-      --}}
+      {{-- SÉCURITÉ --}}
       <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">4. Transmission des informations</h2>
+        <h2 class="project-subtitle">4. Sécurité</h2>
 
         <p class="top-paragraph">
-          Les informations sont fournies volontairement lorsque vous choisissez d’utiliser le formulaire de contact. Les champs indiqués comme nécessaires permettent de traiter correctement votre demande et de vous répondre.
+          Des mesures raisonnables limitent les accès non autorisés, la perte, l’altération et l’usage abusif des données. Avant tout envoi, le serveur vérifie les champs et le résultat du contrôle anti-spam.
         </p>
       </div>
-      {{--
-        =====================================================
-        DESTINATAIRES
-        =====================================================
-      --}}
-      <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">5. Destinataires des données</h2>
+      {{-- COOKIES --}}
+      <div id="cookies" class="mt-12 scroll-mt-48 sm:mt-16">
+        <h2 class="project-subtitle">5. Cookies, statistiques et vidéos</h2>
 
         <p class="top-paragraph">
-          Les messages reçus via le formulaire sont destinés à Valdes Ombilingo. Les prestataires chargés de l’hébergement et de la messagerie peuvent également traiter les données nécessaires à la fourniture de leurs services.
+          Google Analytics 4 est chargé uniquement après acceptation. Il mesure les pages consultées, les clics vers des sites externes et sur les liens de téléchargement, ainsi que les envois réussis du formulaire, afin d’améliorer le site.
         </p>
 
         <p class="next-paragraph">
-          Les services techniques nécessaires au fonctionnement du site et de la messagerie peuvent également traiter certaines données dans le cadre strict de leurs prestations. Le site et la messagerie professionnelle sont notamment hébergés ou fournis par Hostinger.
+          Le nom, l’adresse e-mail et le contenu du formulaire ne lui sont pas transmis, et la personnalisation publicitaire est désactivée. Refuser n’empêche pas d’utiliser le site et ne désactive pas la vérification anti-spam.
         </p>
 
         <p class="next-paragraph">
-          Si vous acceptez la mesure d’audience, Google traite également les données de navigation collectées par Google Analytics.
-        </p>
-      </div>
-      {{--
-        =====================================================
-        HOSTINGER / TRANSFERTS
-        =====================================================
-      --}}
-      <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">6. Hébergement et transferts internationaux</h2>
-
-        <p class="top-paragraph">
-          Le site ainsi que la messagerie professionnelle utilisent des services fournis par Hostinger.
-        </p>
-
-        <p class="next-paragraph">
-          Selon l’infrastructure et les services utilisés par Hostinger, certaines données peuvent être traitées ou transférées en dehors de la République démocratique du Congo. Hostinger indique appliquer des mesures contractuelles et de sécurité destinées à encadrer les traitements et transferts de données réalisés dans le cadre de ses services.
-        </p>
-      </div>
-      {{--
-        =====================================================
-        CONSERVATION
-        =====================================================
-      --}}
-      <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">7. Durée de conservation</h2>
-
-        <p class="top-paragraph">
-          Les messages et informations associés sont conservés uniquement pendant la durée nécessaire au traitement de la demande et au suivi éventuel de l’échange.
-        </p>
-
-        <p class="next-paragraph">
-          Sauf nécessité particulière ou obligation légale, ils sont supprimés au plus tard douze mois après le dernier échange.
-        </p>
-      </div>
-      {{--
-        =====================================================
-        SÉCURITÉ
-        =====================================================
-      --}}
-      <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">8. Sécurité</h2>
-
-        <p class="top-paragraph">
-          Des mesures raisonnables sont mises en œuvre afin de limiter l’accès non autorisé, la perte, l’altération ou l’utilisation abusive des données transmises.
-        </p>
-
-        <p class="next-paragraph">
-          Le formulaire comporte notamment des mécanismes de validation et une protection anti-spam. Les informations sensibles de configuration du site et de la messagerie ne sont pas publiées dans le code accessible publiquement.
-        </p>
-      </div>
-      {{--
-        =====================================================
-        DROITS
-        =====================================================
-      --}}
-      <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">9. Vos droits</h2>
-
-        <p class="top-paragraph">
-          Vous pouvez demander des informations sur les données personnelles vous concernant qui sont détenues dans le cadre des échanges réalisés via ce site.
-        </p>
-
-        <p class="next-paragraph">
-          Vous pouvez également demander, selon les conditions prévues par la législation applicable, leur rectification, leur suppression ou vous opposer à certains traitements.
-        </p>
-        <p class="next-paragraph">
-          Pour exercer ces droits, écrivez à
+          Ce choix ne s’applique pas aux vidéos YouTube intégrées à certaines pages : leur chargement et leur lecture peuvent entraîner le traitement de données techniques par Google, comme l’explique la
           <a
-            href="mailto:contact@valdesombilingo.com"
+            href="https://policies.google.com/privacy?hl=fr"
+            target="_blank"
+            rel="noopener noreferrer"
             class="font-semibold text-brown underline-offset-2 lg:hover:underline"
           >
-            contact@valdesombilingo.com
+            politique de confidentialité de Google
           </a>.
         </p>
-        <span id="cookies"></span>
-      </div>
-      {{--
-        =====================================================
-        COOKIES
-        =====================================================
-      --}}
-      <div class="mt-12 scroll-mt-48 sm:mt-16">
-        <h2 class="project-subtitle">10. Cookies et outils de suivi</h2>
-
-        <p class="top-paragraph">
-          Avec votre accord, ce portfolio utilise Google Analytics 4 pour mesurer les pages consultées, les clics vers des sites externes et les clics sur les liens de téléchargement. Ces statistiques m’aident à comprendre les visites et à améliorer le contenu du site.
-        </p>
 
         <p class="next-paragraph">
-          Google Analytics est chargé uniquement après votre acceptation. Vous pouvez refuser cette mesure sans empêcher l’utilisation du portfolio. Votre acceptation ou votre refus est mémorisé dans votre navigateur pendant 180 jours.
-        </p>
-
-        <p class="next-paragraph">
-          Vous pouvez modifier votre choix à tout moment :
+          Le choix reste modifiable à tout moment :
           <button
             type="button"
             data-cookie-preferences
@@ -254,51 +172,27 @@
             Gérer mes cookies
           </button>
         </p>
-
-        <p class="next-paragraph">
-          Le suivi configuré ne transmet pas à Google Analytics votre nom, votre adresse e-mail ni le contenu du formulaire de contact. Les fonctions de personnalisation publicitaire sont désactivées dans cette intégration.
-        </p>
-
-        <p class="next-paragraph">
-          Certaines pages proposent des vidéos intégrées depuis YouTube. Le choix relatif à Google Analytics ne contrôle pas ces lecteurs. Leur chargement et la lecture des vidéos peuvent entraîner le traitement de données techniques par Google. Pour en savoir plus, consultez
-          <a
-            href="https://policies.google.com/privacy?hl=fr"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="font-semibold text-brown underline-offset-2 lg:hover:underline"
-          >
-            la politique de confidentialité de Google
-          </a>.
-        </p>
       </div>
-      {{--
-        =====================================================
-        MISE À JOUR
-        =====================================================
-      --}}
+      {{-- DROITS --}}
       <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">11. Modification de cette politique</h2>
+        <h2 class="project-subtitle">6. Vos droits</h2>
 
         <p class="top-paragraph">
-          Cette politique peut être mise à jour lorsque les fonctionnalités du site, les prestataires utilisés ou les exigences légales applicables évoluent. La date de dernière mise à jour est indiquée en haut de cette page.
-        </p>
-      </div>
-      {{--
-        =====================================================
-        CONTACT
-        =====================================================
-      --}}
-      <div class="mt-12 sm:mt-16">
-        <h2 class="project-subtitle">12. Contact</h2>
-
-        <p class="top-paragraph">
-          Pour toute question relative à cette politique ou au traitement de vos données personnelles, vous pouvez écrire à
+          Dans les conditions prévues par la législation applicable, vous pouvez demander l’accès à vos données, leur rectification ou leur suppression, ou vous opposer à certains traitements. Il suffit d’écrire à
           <a
             href="mailto:contact@valdesombilingo.com"
             class="font-semibold text-brown underline-offset-2 lg:hover:underline"
           >
             contact@valdesombilingo.com
           </a>.
+        </p>
+      </div>
+      {{-- MISE À JOUR --}}
+      <div class="mt-12 sm:mt-16">
+        <h2 class="project-subtitle">7. Modification de cette politique</h2>
+
+        <p class="top-paragraph">
+          Cette politique peut évoluer avec les fonctionnalités du site, les prestataires ou les exigences légales. La date de dernière mise à jour figure en haut de la page.
         </p>
       </div>
     </div>

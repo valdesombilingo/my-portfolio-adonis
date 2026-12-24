@@ -9,6 +9,7 @@ import { initBackNav } from './back-nav.js'
 import { initAudioPlayer } from './audio-player.js'
 import { initYoutubeVideos } from './youtube-videos.js'
 import { initContactTextarea } from './contact-textarea.js'
+import { initTurnstile } from './turnstile.js'
 import { initCookieConsent } from './cookie-consent.js'
 import { initGoogleAnalytics } from './google-analytics.js'
 
@@ -55,6 +56,7 @@ initBackNav()
 initHeaderNav()
 initNavCapsule()
 initContactTextarea()
+initTurnstile()
 initAudioPlayer()
 initYoutubeVideos()
 

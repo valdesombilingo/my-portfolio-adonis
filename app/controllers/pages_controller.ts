@@ -1,4 +1,5 @@
 import type { HttpContext } from '@adonisjs/core/http'
+import env from '#start/env'
 
 export default class PagesController {
   async home({ view }: HttpContext) {
@@ -10,7 +11,9 @@ export default class PagesController {
   }
 
   async contact({ view }: HttpContext) {
-    return view.render('pages/contact')
+    return view.render('pages/contact', {
+      turnstileSiteKey: env.get('TURNSTILE_SITE_KEY'),
+    })
   }
 
   async privacy({ view }: HttpContext) {

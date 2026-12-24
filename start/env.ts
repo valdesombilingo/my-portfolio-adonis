@@ -40,4 +40,21 @@ export default await Env.create(new URL('../', import.meta.url), {
   SMTP_PORT: Env.schema.number(),
   SMTP_USERNAME: Env.schema.string(),
   SMTP_PASSWORD: Env.schema.string(),
+
+  /*
+  |----------------------------------------------------------
+  | Variables for configuring the limiter package
+  |----------------------------------------------------------
+  */
+  LIMITER_STORE: Env.schema.enum(['database', 'memory'] as const),
+
+  /*
+|--------------------------------------------------------------------------
+| Cloudflare Turnstile
+|--------------------------------------------------------------------------
+*/
+
+  TURNSTILE_SITE_KEY: Env.schema.string(),
+  TURNSTILE_SECRET: Env.schema.string(),
+  TURNSTILE_HOSTNAMES: Env.schema.string(),
 })

@@ -11,6 +11,7 @@ const PagesController = () => import('#controllers/pages_controller')
 const ContactController = () => import('#controllers/contact_controller')
 
 import router from '@adonisjs/core/services/router'
+import { contactThrottle } from '#start/limiter'
 
 router.group(() => {
   router.get('/', [PagesController, 'home']).as('home')
@@ -38,4 +39,4 @@ router.group(() => {
   router.get('/confidentialite', [PagesController, 'privacy']).as('privacy')
 })
 
-router.post('/contact', [ContactController, 'submit']).as('contact.submit')
+router.post('/contact', [ContactController, 'submit']).use(contactThrottle).as('contact.submit')
