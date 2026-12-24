@@ -1,4 +1,4 @@
-# Valdes Ombilingo — Portfolio
+# Valdes Ombilingo - Portfolio
 
 **English** | [Français](./README.fr.md)
 
@@ -57,8 +57,13 @@ Configure the environment as described below, then initialize the application:
 ```bash
 node ace generate:key
 node ace migration:run
+```
+
+```bash
 npm run dev
 ```
+
+Or: `node ace serve --watch`
 
 Open [http://localhost:3333](http://localhost:3333).
 
@@ -88,6 +93,7 @@ By default, the SQLite database is created at `tmp/db.sqlite3`. Database migrati
 | Command | Description |
 | --- | --- |
 | `npm run dev` | Start the development server with HMR |
+| `node ace serve --watch` | Start the development server with automatic restarts |
 | `npm run build` | Build the production application |
 | `npm start` | Start the application from its production directory |
 | `npm run test` | Run the Japa test runner |
@@ -144,8 +150,9 @@ No open-source license has been granted. The project is marked `UNLICENSED` in p
 
 ## Author
 
-**Valdes Ombilingo** — Web developer and digital marketer.
+**Valdes Ombilingo** - Web developer and digital marketer.
 
 - [Portfolio](https://valdesombilingo.com)
 - [GitHub](https://github.com/valdesombilingo)
 - [LinkedIn](https://www.linkedin.com/in/valdes-ombilingo-b94a72359)
+- [Instagram](https://www.instagram.com/valdes__val)
